@@ -1,16 +1,16 @@
 ======================================================================
 REPORTE DE AUDITORÍA — LIMPIEZA Y PREPROCESAMIENTO DE DATOS
-Generado: 2026-11-29T17:15:01.320904+00:00
+Generado: 2026-11-30T21:44:28.060909+00:00
 ======================================================================
 
 --- 1) ESTADO ANTES DE LA LIMPIEZA ---
-Filas totales:               9900
-Corridas (run_id) distintas: 99
+Filas totales:               10000
+Corridas (run_id) distintas: 100
 Duplicados exactos:          0
 Duplicados por (run_id, coin_id): 0
 Nulos por columna (antes):
-  - price_change_24h: 23
-  - price_change_percentage_24h: 23
+  - price_change_24h: 24
+  - price_change_percentage_24h: 24
 
 --- 2) OPERACIONES DE LIMPIEZA APLICADAS ---
 Duplicados eliminados:        0
@@ -19,19 +19,19 @@ Fechas inválidas tras conversión (quedaron como NaT): 0
 Nulos rellenados con 0.0 (justificación: representan una
 variación de precio a 24h; 'sin dato' se interpreta como
 'sin variación reportada' para activos muy nuevos/ilíquidos):
-  - price_change_24h: 23 valores
-  - price_change_percentage_24h: 23 valores
+  - price_change_24h: 24 valores
+  - price_change_percentage_24h: 24 valores
 
 --- 3) TRANSFORMACIONES ADICIONALES ---
   - is_price_change_outlier (bandera IQR, no elimina filas)
   - market_cap_normalized (escalado min-max por run_id)
-Outliers detectados en variación 24h (IQR, rango normal (-5.42, 4.9)): 1423 filas marcadas (no eliminadas)
+Outliers detectados en variación 24h (IQR, rango normal (-5.39, 4.89)): 1440 filas marcadas (no eliminadas)
 
 --- 4) ESTADO DESPUÉS DE LA LIMPIEZA ---
-Filas totales:  9900
+Filas totales:  10000
 Columnas totales: 19 (se agregaron 2: is_price_change_outlier, market_cap_normalized)
 Nulos por columna (después): ninguno
 
 --- 5) COMPARATIVA RESUMIDA ---
-Filas: 9900 -> 9900 (sin cambio)
+Filas: 10000 -> 10000 (sin cambio)
 Integridad de datos: CONFIRMADA
