@@ -1,7 +1,7 @@
 AUDITORÍA DE INGESTA — EA1 Proyecto integrador
 ============================================================
-run_id:              20261212T015813Z-4fc05b
-ejecutado:           2026-12-12T01:58:13.195326+00:00
+run_id:              20261213T004138Z-e7c6c7
+ejecutado:           2026-12-13T00:41:38.413913+00:00
 fuente:              https://api.coingecko.com/api/v3/coins/markets
 
 CONTEO DE REGISTROS
