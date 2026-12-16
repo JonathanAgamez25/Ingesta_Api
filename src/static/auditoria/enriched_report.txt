@@ -1,6 +1,6 @@
 ============================================================
 EA3 — Enriquecimiento de datos (CoinGecko)
-Ejecutado: 2026-12-15T05:47:35.673051+00:00
+Ejecutado: 2026-12-16T03:59:01.348254+00:00
 ============================================================
 Dataset base cargado: 100 registros, 19 columnas.
 
@@ -13,12 +13,12 @@ Leyendo fuentes adicionales:
 [TXT] notas.txt leído: 50 registros (nota).
 
 Cruzando cada fuente contra el dataset base (join por 'id'):
-  → Cruce con categorias.json (JSON): 34/100 registros coincidentes (34.0%). Columnas agregadas: ['categoria', 'subcategoria']
-  → Cruce con consenso.xlsx (XLSX): 34/100 registros coincidentes (34.0%). Columnas agregadas: ['mecanismo_consenso', 'anio_lanzamiento']
-  → Cruce con sitios_web.csv (CSV): 34/100 registros coincidentes (34.0%). Columnas agregadas: ['sitio_web']
-  → Cruce con casos_uso.xml (XML): 34/100 registros coincidentes (34.0%). Columnas agregadas: ['caso_de_uso']
-  → Cruce con tipo_red.html (HTML): 34/100 registros coincidentes (34.0%). Columnas agregadas: ['tipo_red']
-  → Cruce con notas.txt (TXT): 34/100 registros coincidentes (34.0%). Columnas agregadas: ['nota']
+  → Cruce con categorias.json (JSON): 33/100 registros coincidentes (33.0%). Columnas agregadas: ['categoria', 'subcategoria']
+  → Cruce con consenso.xlsx (XLSX): 33/100 registros coincidentes (33.0%). Columnas agregadas: ['mecanismo_consenso', 'anio_lanzamiento']
+  → Cruce con sitios_web.csv (CSV): 33/100 registros coincidentes (33.0%). Columnas agregadas: ['sitio_web']
+  → Cruce con casos_uso.xml (XML): 33/100 registros coincidentes (33.0%). Columnas agregadas: ['caso_de_uso']
+  → Cruce con tipo_red.html (HTML): 33/100 registros coincidentes (33.0%). Columnas agregadas: ['tipo_red']
+  → Cruce con notas.txt (TXT): 33/100 registros coincidentes (33.0%). Columnas agregadas: ['nota']
 
 ============================================================
 RESUMEN DEL ENRIQUECIMIENTO
