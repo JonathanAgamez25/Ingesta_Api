@@ -1,11 +1,11 @@
 ======================================================================
 REPORTE DE AUDITORÍA — LIMPIEZA Y PREPROCESAMIENTO DE DATOS
-Generado: 2026-12-31T16:51:05.628658+00:00
+Generado: 2027-01-01T16:58:12.898030+00:00
 ======================================================================
 
 --- 1) ESTADO ANTES DE LA LIMPIEZA ---
-Filas totales:               13000
-Corridas (run_id) distintas: 130
+Filas totales:               13100
+Corridas (run_id) distintas: 131
 Duplicados exactos:          0
 Duplicados por (run_id, coin_id): 0
 Nulos por columna (antes):
@@ -25,13 +25,13 @@ variación de precio a 24h; 'sin dato' se interpreta como
 --- 3) TRANSFORMACIONES ADICIONALES ---
   - is_price_change_outlier (bandera IQR, no elimina filas)
   - market_cap_normalized (escalado min-max por run_id)
-Outliers detectados en variación 24h (IQR, rango normal (-5.3, 4.79)): 2017 filas marcadas (no eliminadas)
+Outliers detectados en variación 24h (IQR, rango normal (-5.27, 4.8)): 2038 filas marcadas (no eliminadas)
 
 --- 4) ESTADO DESPUÉS DE LA LIMPIEZA ---
-Filas totales:  13000
+Filas totales:  13100
 Columnas totales: 19 (se agregaron 2: is_price_change_outlier, market_cap_normalized)
 Nulos por columna (después): ninguno
 
 --- 5) COMPARATIVA RESUMIDA ---
-Filas: 13000 -> 13000 (sin cambio)
+Filas: 13100 -> 13100 (sin cambio)
 Integridad de datos: CONFIRMADA
